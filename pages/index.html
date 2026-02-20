@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GGLINK</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="/styles/index.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>            
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #000000;
+            color: #ffffff;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: 0.3s ease;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        header.nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            height: 80px;
+            background: rgba(0, 0, 0, 0.9);
+            border-bottom: 1px solid #222;
+            display: flex;
+            align-items: center;
+            z-index: 1000;
+            backdrop-filter: blur(10px);
+        }
+        .nav-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 900;
+            letter-spacing: -1px;
+            text-transform: uppercase;
+        }
+
+        .logo span {
+            color: #666;
+        }
+
+        .nav-menu {
+            display: flex;
+            gap: 30px;
+        }
+
+        .nav-menu a {
+            font-size: 13px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #888;
+        }
+
+        .nav-menu a:hover {
+            color: #fff;
+        }
+
+        .nav-auth .btn-login {
+            font-size: 13px;
+            margin-right: 20px;
+            font-weight: 600;
+            color: #888;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            font-weight: 700;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            cursor: pointer;
+            border-radius: 2px;
+            transition: 0.3s;
+        }
+
+        .btn-white {
+            background: #ffffff;
+            color: #000000;
+            border: 1px solid #ffffff;
+        }
+
+        .btn-white:hover {
+            background: #000000;
+            color: #ffffff;
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: #ffffff;
+            border: 1px solid #333;
+        }
+
+        .btn-outline:hover {
+            border-color: #ffffff;
+        }
+
+        .hero {
+            padding: 200px 0 100px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 80px;
+            font-weight: 900;
+            letter-spacing: -3px;
+            line-height: 0.9;
+            margin-bottom: 25px;
+            text-transform: uppercase;
+        }
+
+        .hero p {
+            font-size: 18px;
+            color: #666;
+            max-width: 600px;
+            margin: 0 auto 40px;
+            font-weight: 300;
+        }
+
+    </style>
+    <header class="nav">
+        <div class="container nav-content">
+            <a href="#" class="logo">GG<span>LINK</span></a>
+            <nav class="nav-menu">
+                <a href="#">Игроки</a>
+                <a href="#">Игры</a>
+                <a href="#">Рейтинг</a>
+                <a href="#">Блог</a>
+            </nav>
+
+            <div class="nav-auth">
+                <a href="#" class="btn-login">Войти</a>
+                <a href="#" class="btn btn-white">Регистрация</a>
+            </div>
+        </div>
+    </header>
+    <section class="hero" data-aos="fade-up">
+        <div class="container">
+            <h1>Find your <br> Perfect Duo</h1>
+            <p>Прекрати играть в одиночку. Найди адекватных тиммейтов для побед в любимых дисциплинах.</p>
+            <div style="display: flex; justify-content: center; gap: 15px;">
+                <a href="#" class="btn btn-white">Найти игрока</a>
+                <a href="#" class="btn btn-outline">Заполнить анкету</a>
+            </div>
+        </div>
+    </section>
+    <div class="container">
+        <div class="search-strip" data-aos="fade-up">
+            <div class="filter-item">
+                <label>Выберите игру</label>
+                <select>
+                    <option>Counter-Strike 2</option>
+                    <option>Dota 2</option>
+                    <option>Valorant</option>
+                    <option>League of Legends</option>
+                </select>
+            </div>
+            <div class="fade"></div>
+            <div>
+
+            </div>
